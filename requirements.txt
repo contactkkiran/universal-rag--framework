@@ -1,0 +1,5 @@
+
+PyYAML
+pydantic
+python-dotenv
+pytest

@@ -1,0 +1,27 @@
+application:
+  name: autopilot-ai
+  domain: automotive
+
+document:
+  source: pdf
+
+chunking:
+  strategy: recursive
+  chunk_size: 1000
+  chunk_overlap: 200
+
+embedding:
+  provider: openai
+  model: text-embedding-3-small
+
+vector_store:
+  provider: qdrant
+  collection: automotive_docs
+
+retrieval:
+  strategy: similarity
+  top_k: 5
+
+generation:
+  provider: openai
+  model: gpt-4o-mini
